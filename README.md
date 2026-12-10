@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="docs/mphyschem_logo.png" alt="MPhysChem Lab" width="76" />&nbsp;&nbsp;&nbsp;<img src="docs/cemol_logo.png" alt="CEMOL — Centro de Estabilidade Biomolecular do Cerrado" width="76" />
+
+</div>
+
+<div align="center">
+
 # ConformerMPhysChem
 
 <img src="conformerlab/app/Imagem.jpeg" alt="Superimposed conformer ensemble" width="420"/>
@@ -157,4 +163,16 @@ Unit conventions and the change history are documented in
 <sub>The DFT levels cited are the reference training sets of the models
 (AIMNet2: ωB97M-D3; MACE-OFF23: ωB97M-D3(BJ)). Actual accuracy is system-dependent;
 "in minutes" depends on molecule size, the number of conformers, and the CPU.</sub>
+</div>
+
+---
+
+<div align="center">
+
+<img src="docs/mphyschem_logo.png" alt="MPhysChem Lab" width="120" />&nbsp;&nbsp;&nbsp;<img src="docs/cemol_logo.png" alt="CEMOL — Centro de Estabilidade Biomolecular do Cerrado" width="120" />
+
+<br />
+
+**MPhysChem Lab** · **CEMOL — Centro de Estabilidade Biomolecular do Cerrado (UEG)**
+
 </div>
